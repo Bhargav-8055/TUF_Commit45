@@ -51,3 +51,8 @@ Input: nums = [-2, -3, -7, -2, -10, -4]
 Output: -2
 Explanation:
 The element on index 0 or index 3 make up the largest sum when taken as a subarray
+
+| Approach | Time Complexity | Space Complexity |
+|---|---|---|
+| Brute Force | O(N²) | O(1) |
+| Kadane Algorithm | O(N) | O(1) |
