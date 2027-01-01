@@ -1,25 +1,23 @@
-// Given an integer array nums of size n, return the majority element of the array.
-// The majority element of an array is an element that appears more than n/2 times in the array. The array is guaranteed to have a majority element.
-
-// Example 1:
-// Input: nums = [7, 0, 0, 1, 7, 7, 2, 7, 7]
-// Output: 7
-// Explanation:
-// The number 7 appears 5 times in the 9 sized array
-
-// Example 2:
-// Input: nums = [1, 1, 1, 2, 1, 2]
-// Output: 1
-// Explanation:
-// The number 1 appears 4 times in the 6 sized array
-
-// BRUTE FORCE: TC: O(N) and SC: O(N) --> Store frequencies in hashmap and return the one which freq > n/2
 package TUF_Commit45.Day_01;
 import java.util.*;
 
+// BRUTE FORCE: TC: O(N^2) and SC: O(1)
+//         for(int i = 0; i < n; i++){
+//              int count = 0, number = nums[i];
+//              for(int j = 0; j < n; j++){
+//                    if(number == nums[i]){
+//                        count++;
+//                    }
+//                }
 
-// class MajorityElement {
-//     public int majorityElement(int[] nums) {
+//                if(count > n/2){
+//                    return number;
+//                }
+//         }
+//         return -1;
+
+// HASHMAP: TC: O(N) and SC: O(N) --> Store frequencies in hashmap and return the one which freq > n/2
+
 //         Map<Integer, Integer> m = new HashMap<>();
 //         for(int i: nums){
 //             m.put(i, m.getOrDefault(i,0)+1);
@@ -31,8 +29,6 @@ import java.util.*;
 //             }
 //         }
 //         return -1;
-//     }
-// }
 
 // OPTIMIZED : TC: O(N) and SC: O(1) --> Boyer Moore's Algo --> if count = 0 assign candidate as that num
 // then if candidate == num[i] count++ else count--; then check count of candidate > n/2 and return it
