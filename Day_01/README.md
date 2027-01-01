@@ -4,7 +4,7 @@
 | No. | Problem | Solution |
 |---|---|---|
 | 1 | Majority Element | [Code](MajorityElement.java) |
-| 2 | Maximum Subarray | [Code](MaximumSubarray.java) |
+| 2 | Maximum Subarray | [Code](KadaneAlgorithm.java) |
 | 3 | Two Sum | [Code](TwoSum.java) |
 | 4 | Problem 4 | [Code](Problem4.java) |
 | 5 | Problem 5 | [Code](Problem5.java) |
